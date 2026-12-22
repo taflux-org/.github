@@ -1,5 +1,10 @@
 # taflux
 
+> **Recently Published**: [https://github.com/taflux-org/taflux](https://github.com/taflux-org/taflux)
+> Further information will be published shortly at [taflux.ch](https://taflux.ch/).
+
+---
+
 **Knowledge that people and AI can rely on.**
 
 taflux is an open-source knowledge base for people and AI. It makes the
@@ -9,8 +14,7 @@ gaps or guessing.
 
 **AI prepares. People decide.**
 
-> **Recently Published**: [https://github.com/taflux-org/taflux](https://github.com/taflux-org/taflux)
-> Further information will be published shortly at [taflux.ch](https://taflux.ch/).
+---
 
 ## What makes taflux different?
 
